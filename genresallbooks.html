@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        const books = {
+    "books":
+    [
+        {
+            "title":"The Great Gatsby",
+            "author":"F. Scott Fitzgerald",
+            "publicationYear":"1925",
+            "genres":["Fiction", "Classics"]
+        },
+        {
+            "title":"To Kill a Mockingbird",
+            "author":"Harper Lee",
+            "publicationYear":"1960",
+            "genres":["Fiction", "Coming-of-Age"]
+        }
+    ]
+};
+           console.log("Genres of all books:");
+    for (let i = 0; i < books.books.length; i++) {
+      console.log(books.books[i].genres.join(", "));
+    }
+    </script>
+</body>
+</html>
